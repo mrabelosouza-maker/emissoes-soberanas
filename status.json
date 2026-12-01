@@ -1,13 +1,11 @@
 {
- "gerado": "2026-12-01T19:47:05",
+ "gerado": "2026-12-01T19:52:40",
  "paises": [
   {
    "pais": "Colômbia",
    "arquivo": "colombia.html",
-   "ultimo_leilao": "04/nov/26",
-   "atrasados": [
-    "Leilões de TES"
-   ]
+   "ultimo_leilao": "25/nov/26",
+   "atrasados": []
   }
  ]
 }
