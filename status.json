@@ -1,10 +1,16 @@
 {
- "gerado": "2026-12-01T19:52:40",
+ "gerado": "2026-12-02T11:42:19",
  "paises": [
   {
    "pais": "Colômbia",
    "arquivo": "colombia.html",
    "ultimo_leilao": "25/nov/26",
+   "atrasados": []
+  },
+  {
+   "pais": "México",
+   "arquivo": "mexico.html",
+   "ultimo_leilao": "03/dez/26",
    "atrasados": []
   }
  ]
