@@ -1,31 +1,38 @@
 {
- "gerado": "2026-12-02T21:43:50",
+ "gerado": "2026-12-03T15:27:31",
  "paises": [
   {
    "pais": "Colômbia",
    "arquivo": "colombia.html",
    "ultimo_leilao": "01/dez/26",
-   "atrasados": []
+   "atrasados": [
+    "Emissão externa (títulos internacionais do governo geral)"
+   ]
   },
   {
    "pais": "México",
    "arquivo": "mexico.html",
    "ultimo_leilao": "01/dez/26",
-   "atrasados": []
+   "atrasados": [
+    "Emissão externa (títulos internacionais do governo geral)"
+   ]
   },
   {
    "pais": "África do Sul",
    "arquivo": "africa-do-sul.html",
    "ultimo_leilao": "01/dez/26",
    "atrasados": [
-    "Leilões · T-Bills (resultado por leilão)"
+    "Leilões · T-Bills (resultado por leilão)",
+    "Emissão externa (títulos internacionais do governo geral)"
    ]
   },
   {
    "pais": "Chile",
    "arquivo": "chile.html",
    "ultimo_leilao": "24/nov/26",
-   "atrasados": []
+   "atrasados": [
+    "Emissão externa (títulos internacionais do governo geral)"
+   ]
   }
  ]
 }
