@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T21:41:42",
+ "gerado": "2026-12-08T21:42:39",
  "paises": [
   {
    "pais": "Colômbia",
@@ -10,13 +10,13 @@
   {
    "pais": "México",
    "arquivo": "mexico.html",
-   "ultimo_leilao": "01/dez/26",
+   "ultimo_leilao": "08/dez/26",
    "atrasados": []
   },
   {
    "pais": "África do Sul",
    "arquivo": "africa-do-sul.html",
-   "ultimo_leilao": "04/dez/26",
+   "ultimo_leilao": "08/dez/26",
    "atrasados": [
     "Leilões · T-Bills (resultado por leilão)"
    ]
