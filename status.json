@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-10T22:00:10",
+ "gerado": "2026-12-11T22:06:21",
  "paises": [
   {
    "pais": "Colômbia",
@@ -11,7 +11,9 @@
    "pais": "México",
    "arquivo": "mexico.html",
    "ultimo_leilao": "08/dez/26",
-   "atrasados": []
+   "atrasados": [
+    "Dívida líquida do setor público"
+   ]
   },
   {
    "pais": "África do Sul",
