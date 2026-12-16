@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-14T21:53:11",
+ "gerado": "2026-12-15T21:47:01",
  "paises": [
   {
    "pais": "Colômbia",
    "arquivo": "colombia.html",
-   "ultimo_leilao": "09/dez/26",
+   "ultimo_leilao": "15/dez/26",
    "atrasados": []
   },
   {
    "pais": "México",
    "arquivo": "mexico.html",
-   "ultimo_leilao": "08/dez/26",
+   "ultimo_leilao": "15/dez/26",
    "atrasados": [
     "Dívida líquida do setor público"
    ]
@@ -18,7 +18,7 @@
   {
    "pais": "África do Sul",
    "arquivo": "africa-do-sul.html",
-   "ultimo_leilao": "11/dez/26",
+   "ultimo_leilao": "15/dez/26",
    "atrasados": [
     "Leilões · T-Bills (resultado por leilão)",
     "T-bills, emissão líquida mensal",
