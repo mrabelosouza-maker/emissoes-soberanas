@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T21:47:01",
+ "gerado": "2026-12-16T21:42:27",
  "paises": [
   {
    "pais": "Colômbia",
@@ -29,7 +29,10 @@
    "pais": "Chile",
    "arquivo": "chile.html",
    "ultimo_leilao": "24/nov/26",
-   "atrasados": []
+   "atrasados": [
+    "Leilões de bonos da Tesorería (BTP/BTU)",
+    "Ativos do Tesouro (pesos e dólares)"
+   ]
   }
  ]
 }
