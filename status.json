@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T21:43:48",
+ "gerado": "2026-12-22T21:43:38",
  "paises": [
   {
    "pais": "Colômbia",
@@ -10,7 +10,7 @@
   {
    "pais": "México",
    "arquivo": "mexico.html",
-   "ultimo_leilao": "15/dez/26",
+   "ultimo_leilao": "22/dez/26",
    "atrasados": [
     "Dívida líquida do setor público"
    ]
@@ -21,6 +21,7 @@
    "ultimo_leilao": "15/dez/26",
    "atrasados": [
     "Leilões · T-Bills (resultado por leilão)",
+    "Leilões · Inflação (ILB)",
     "T-bills, emissão líquida mensal",
     "Títulos: emissão bruta, resgates e trocas (mensal)",
     "Estoque por título (vencimentos, prazo médio)",
