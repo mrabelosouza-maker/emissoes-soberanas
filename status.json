@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T21:45:59",
+ "gerado": "2026-12-26T21:41:52",
  "paises": [
   {
    "pais": "Colômbia",
@@ -20,6 +20,7 @@
    "atrasados": [
     "Leilões · T-Bills (resultado por leilão)",
     "Leilões · Inflação (ILB)",
+    "Leilões · Prefixado (Fixed)",
     "T-bills, emissão líquida mensal",
     "Títulos: emissão bruta, resgates e trocas (mensal)",
     "Estoque por título (vencimentos, prazo médio)",
